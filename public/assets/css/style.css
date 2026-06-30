@@ -1,0 +1,26 @@
+html {
+    height: 100%;
+}
+
+body {
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+    padding-top: 70px;
+}
+
+body > .container,
+body > div {
+    flex: 1;
+}
+
+footer {
+    flex-shrink: 0;
+}
+
+/* Foto circular nas tabelas */
+.img-foto-tabela {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+}
